@@ -1,1 +1,5 @@
-/test.json
+test.json
+token.txt
+.venv
+.vscode/
+__pycache__/
